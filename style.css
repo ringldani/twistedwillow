@@ -1,0 +1,15 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+}
+
+h1 {
+    color: darkred;
+}
+button {
+    background-color: darkred;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+}
